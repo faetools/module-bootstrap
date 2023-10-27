@@ -1,2 +1,2 @@
-# github.com/faetools/module-bootstrap-base v0.0.0-20230929213348-f8e12d92946f
-# github.com/faetools/module-css-bundler v0.0.0-20230929213230-863263410341
+# github.com/faetools/module-bootstrap-base v0.0.0-20231027155116-241416527999
+# github.com/faetools/module-css-bundler v0.0.0-20231027154931-f3641bf38408
