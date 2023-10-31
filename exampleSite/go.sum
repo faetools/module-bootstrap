@@ -4,3 +4,4 @@ github.com/faetools/module-bootstrap-base v0.0.0-20230806160759-71520991d822/go.
 github.com/faetools/module-bootstrap-base v0.0.0-20230816213911-356ee65d9cc3/go.mod h1:U3aXN6p7v/h2cYc/fNw4N/eLHqW5S1jgfdT8PzEeG7U=
 github.com/faetools/module-bootstrap-base v0.0.0-20230929213348-f8e12d92946f/go.mod h1:k8tSOX52RmlOIzYs3rTOZhylGxjJjqCU7IcEOmkj2nM=
 github.com/faetools/module-bootstrap-base v0.0.0-20231027155116-241416527999/go.mod h1:HblXIYQ/fHdVAndZIXvg8LVrdmfyqbLs9t5dS3Dd5po=
+github.com/faetools/module-bootstrap-base v0.0.0-20231031001407-d61bbbb7d092/go.mod h1:hqz8WCZ7s/xkNH5LtOs/6o9fnPXzv2ZMdNcHbROExNE=
