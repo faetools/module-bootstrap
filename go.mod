@@ -1,5 +1,5 @@
 module github.com/faetools/module-bootstrap
 
-go 1.22.0
+go 1.23.2
 
-require github.com/faetools/module-bootstrap-base v0.0.0-20240306145255-5992481ceb61 // indirect
+require github.com/faetools/module-bootstrap-base v0.0.0-20241220170941-f4e4af765940 // indirect
