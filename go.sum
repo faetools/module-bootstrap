@@ -8,6 +8,8 @@ github.com/faetools/module-bootstrap-base v0.0.0-20261220171424-18463a168478 h1:
 github.com/faetools/module-bootstrap-base v0.0.0-20261220171424-18463a168478/go.mod h1:vqaGJfJKsSoXYlLHLs/Z5KyCXdRphn/G+2BTxapq7Go=
 github.com/faetools/module-bootstrap-base v0.0.0-20261220231122-906f223c2bcb h1:SJ8+tgODWg36ZtVtHur+zwmMmZaId9f2akWQa7jc6RA=
 github.com/faetools/module-bootstrap-base v0.0.0-20261220231122-906f223c2bcb/go.mod h1:DxpBn+RjwiEKo6mZZAc++h+BtSm8cluiA8ozEJcxWzI=
+github.com/faetools/module-bootstrap-base v0.0.0-20261221051110-774fc42f5c78 h1:+8whH3bMnwiQi49fRMKdA6CV3qnv3zZxNf+BO3bWE7w=
+github.com/faetools/module-bootstrap-base v0.0.0-20261221051110-774fc42f5c78/go.mod h1:mxnL9Epy/HQZ4WHieI4qcIXmHJB5yD/zurKSHLTGjqM=
 github.com/faetools/module-css-bundler v0.0.0-20261219230631-197e4744643f h1:j75t2ggnPEk5KJZGxcwYuK9DtREvbMEMz77iQQTy2pQ=
 github.com/faetools/module-css-bundler v0.0.0-20261219230631-197e4744643f/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
 github.com/faetools/module-css-bundler v0.0.0-20261220023603-2c9f0c1c6519 h1:zmrkKRpedg+PU6xmampbDZLjohNBKSpHUZLLhWq3KKs=
@@ -16,5 +18,7 @@ github.com/faetools/module-css-bundler v0.0.0-20261220170757-b929b867c309 h1:mZt
 github.com/faetools/module-css-bundler v0.0.0-20261220170757-b929b867c309/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
 github.com/faetools/module-css-bundler v0.0.0-20261220230708-8be3a7b2c3f1 h1:PK9ZorIVlN1JiD6vOD6eJwIyIr8+3Uv5tL51ujZiOtM=
 github.com/faetools/module-css-bundler v0.0.0-20261220230708-8be3a7b2c3f1/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
+github.com/faetools/module-css-bundler v0.0.0-20261221050602-fe0b33379bda h1:aNXOtCcG/KzZ67KuCr+XQ77ims5l/LpeKotRA+lSPkA=
+github.com/faetools/module-css-bundler v0.0.0-20261221050602-fe0b33379bda/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
 github.com/twbs/bootstrap v6.0.0-alpha.2+incompatible h1:ziOz6oQPfWKNe4lTyS8CKAVGs9cg4su1YJK19sdyQOk=
 github.com/twbs/bootstrap v6.0.0-alpha.2+incompatible/go.mod h1:fZTSrkpSf0/HkL0IIJzvVspTt1r9zuf7XlZau8kpcY0=
