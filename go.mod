@@ -3,7 +3,7 @@ module github.com/faetools/module-bootstrap
 go 1.23.2
 
 require (
-	github.com/faetools/module-bootstrap-base v0.0.0-20261223104806-b49c39131723 // indirect
-	github.com/faetools/module-css-bundler v0.0.0-20261223103826-5e6e8cede549 // indirect
+	github.com/faetools/module-bootstrap-base v0.0.0-20261223171444-8ff5e10253f1 // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20261223153821-77e04f48ef14 // indirect
 	github.com/twbs/bootstrap v6.0.0-alpha.2+incompatible // indirect
 )
