@@ -6,4 +6,7 @@ replace github.com/faetools/module-bootstrap => ../
 
 require (
 	github.com/faetools/module-bootstrap v0.0.0-20230321095625-6e74691d79c7 // indirect
+	github.com/faetools/module-bootstrap-base v0.0.0-20261227050211-14b98a785791 // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20261226171737-1449bdb7b6ad // indirect
+	github.com/twbs/bootstrap v6.0.0-alpha.2+incompatible // indirect
 )
