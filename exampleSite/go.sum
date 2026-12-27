@@ -1,6 +1,6 @@
-github.com/faetools/module-bootstrap-base v0.0.0-20261227050211-14b98a785791 h1:wjmEZ5rskJZGzlcTWxI5swGgY1Kxh87ga77wuznVEiA=
-github.com/faetools/module-bootstrap-base v0.0.0-20261227050211-14b98a785791/go.mod h1:Uwg1ZObOj5n7SrRkF1XT3qA/wl8GD+dwmvyjcf/yvf4=
-github.com/faetools/module-css-bundler v0.0.0-20261226171737-1449bdb7b6ad h1:Pcr7dEcQcK7ApKz3nbunnplRduQNMtBHXf6fQnFQupw=
-github.com/faetools/module-css-bundler v0.0.0-20261226171737-1449bdb7b6ad/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
+github.com/faetools/module-bootstrap-base v0.0.0-20261227162146-e4b24b4d0606 h1:nyDJ5BtmPPFR+Dy4yvv+Eu6JFazkgoaZg+LqqwK+Kh0=
+github.com/faetools/module-bootstrap-base v0.0.0-20261227162146-e4b24b4d0606/go.mod h1:lYPbtJMMJVNkbE3sFMBXGoUHyXvKnS2pWAPm/+IoRdw=
+github.com/faetools/module-css-bundler v0.0.0-20261227161850-845fe031e2d6 h1:r5+dNzkl6kFoklLo4ExKilwBVId+KCClLEZZlf2ms8A=
+github.com/faetools/module-css-bundler v0.0.0-20261227161850-845fe031e2d6/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
 github.com/twbs/bootstrap v6.0.0-alpha.2+incompatible h1:ziOz6oQPfWKNe4lTyS8CKAVGs9cg4su1YJK19sdyQOk=
 github.com/twbs/bootstrap v6.0.0-alpha.2+incompatible/go.mod h1:fZTSrkpSf0/HkL0IIJzvVspTt1r9zuf7XlZau8kpcY0=
