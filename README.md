@@ -2,3 +2,25 @@
 # module-bootstrap
 
 ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
+
+<h3 align="center">All of Bootstrap's styles for a Hugo site</h3>
+
+A Hugo module that adds the styles of [Bootstrap](https://github.com/twbs/bootstrap/), with its defaults, to a site's style bundle. The Sass sources come from [module-bootstrap-base](https://github.com/faetools/module-bootstrap-base), which is the one to import where a site configures Bootstrap itself. Bootstrap's JavaScript is not included.
+
+## Usage
+
+Import the module in the site's configuration:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-bootstrap
+```
+
+and have the pages render the `head/css` partial of [module-css-bundler](https://github.com/faetools/module-css-bundler) in their head, as the [example site](exampleSite/layouts/_default/baseof.html) does. Bootstrap's classes then work on every page:
+
+```html
+<div class="alert theme-primary">Hello world!</div>
+```
+
+The version is the one `go.mod` names, Bootstrap 6 for now, which is still an alpha release. It renames classes of Bootstrap 5: `alert theme-primary` was `alert alert-primary`.
