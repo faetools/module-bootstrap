@@ -1,6 +1,6 @@
 module github.com/faetools/module-bootstrap
 
-go 1.23.2
+go 1.27
 
 require (
 	github.com/faetools/module-bootstrap-base v0.0.0-20270101110246-36d141c4602b // indirect
